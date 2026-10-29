@@ -69,7 +69,7 @@ const Projects = () => {
         { name: "React", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" },
         { name: "Node.js", color: "text-green-400 bg-green-500/10 border-green-500/20" }
       ],
-      demoUrl: "#"
+      demoUrl: "https://www.ishikatourandtravels.com/"
     },
     {
       id: 2,
