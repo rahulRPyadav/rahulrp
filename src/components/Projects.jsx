@@ -20,7 +20,7 @@ import ishikaImg from '../assets/ishika.png';
 import debateImg from '../assets/debate.png';
 import rlImg from '../assets/rl.png';
 import arIImg from '../assets/arI.png';
-import sqlImg from '../assests/SQL Handbook_ Learn and Practise SQL.png';
+import sqlImg from '../assets/sql.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
