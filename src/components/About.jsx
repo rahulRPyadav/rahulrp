@@ -167,9 +167,7 @@ const About = () => {
               efficient, and user-centric web applications.
             </p>
             <p>
-              Currently in my final year of BCA while gaining practical industry
-              experience as a MERN Stack Developer, I bridge the gap between
-              backend logic and sleek frontend UI.
+             A BCA graduate with practical industry experience as a MERN Stack Developer, passionate about building scalable web applications. I bridge the gap between robust backend logic and sleek, user-friendly frontend interfaces.
             </p>
             <p className="p-3.5 bg-[#131824]/60 border border-gray-800/80 rounded-2xl backdrop-blur-sm">
               <Sparkles
