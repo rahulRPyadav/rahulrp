@@ -20,6 +20,7 @@ import ishikaImg from '../assets/ishika.png';
 import debateImg from '../assets/debate.png';
 import rlImg from '../assets/rl.png';
 import arIImg from '../assets/arI.png';
+import sqlImg from '../assests/SQL Handbook_ Learn and Practise SQL.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -124,7 +125,7 @@ const Projects = () => {
       category: "Frontend",
       type: "Frontend",
       description: "Developed an interactive SQL learning platform covering Basic to Advanced SQL concepts. It provides a structured collection of SQL commands, syntax, and examples with categorized topics such as DML, DDL, Joins, Aggregates, Constraints, Procedures, Triggers, Indexes, and Transactions.",
-      image: arIImg,
+      image: sqlImg,
       icon: <Code2 className="w-4 h-4 text-purple-400" />,
       tags: [
         { name: "React", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" },
