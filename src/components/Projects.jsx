@@ -117,6 +117,21 @@ const Projects = () => {
         { name: "Framer Motion", color: "text-purple-400 bg-purple-500/10 border-purple-500/20" }
       ],
       demoUrl: "https://arinstabyrp.vercel.app/"
+    },
+    {
+      id: 5,
+      title: "Cosdg Page",
+      category: "Frontend",
+      type: "Frontend",
+      description: "A modern and responsive corporate hiring and career portal developed for ARINSTA PVT LTD to showcase current job openings and connect talented professionals with available career opportunities.",
+      image: arIImg,
+      icon: <Code2 className="w-4 h-4 text-purple-400" />,
+      tags: [
+        { name: "React", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" },
+        { name: "Tailwind CSS", color: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20" },
+        { name: "Framer Motion", color: "text-purple-400 bg-purple-500/10 border-purple-500/20" }
+      ],
+      demoUrl: "https://arinstabyrp.vercel.app/"
     }
   ];
 
