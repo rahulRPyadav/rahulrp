@@ -121,7 +121,7 @@ const Hero = () => {
           {/* Role Subtitle */}
           <p className="text-lg sm:text-2xl font-semibold text-gray-300 leading-snug">
             MERN Stack Developer <span className="text-blue-500">|</span> BCA
-            Final Year
+            Graduate 
             <br />
             <span className="text-gray-400 font-normal">Aspiring </span>
             <span className="text-blue-400 font-bold bg-blue-500/10 px-2 py-0.5 rounded-lg border border-blue-500/20 inline-block mt-1 sm:mt-0">
