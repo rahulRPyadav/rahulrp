@@ -57,17 +57,6 @@ const Experience = () => {
       logoBg: "bg-gradient-to-br from-emerald-950/60 to-green-950/60 border-emerald-500/30 text-emerald-400",
       description: "Completed comprehensive hands-on training in frontend and backend web development. Engineered multiple real-world projects using React.js and Node.js while mastering Git & GitHub workflow.",
       tags: ["React.js", "Node.js", "JavaScript ES6+", "Git & GitHub", "REST APIs"]
-    },
-    {
-      id: 4,
-      role: "Web Development Trainee",
-      company: "WsCube Tech, Jaipur",
-      period: "Jun 2025 - Jan 2026",
-      isCurrent: false,
-      isBuildingIcon: true,
-      logoBg: "bg-gradient-to-br from-emerald-950/60 to-green-950/60 border-emerald-500/30 text-emerald-400",
-      description: "Completed comprehensive hands-on training in frontend and backend web development. Engineered multiple real-world projects using React.js and Node.js while mastering Git & GitHub workflow.",
-      tags: ["React.js", "Node.js", "JavaScript ES6+", "Git & GitHub", "REST APIs"]
     }
   ];
 
