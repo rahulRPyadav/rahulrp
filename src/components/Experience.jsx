@@ -25,7 +25,7 @@ const Experience = () => {
   const experiences = [
     {
       id: 1,
-      role: "Full Stack Developer (Intern)",
+      role: "Full Stack Developer ",
       company: "AR INSTA IT Solutions, Jaipur",
       period: "May  2026 - Present",
       isCurrent: true,
@@ -37,7 +37,7 @@ const Experience = () => {
     },
     {
       id: 2,
-      role: "Web Development Intern",
+      role: "Web Developer",
       company: "HexSoftwares (Virtual)",
       period: "Jan 2026 - Feb 2026",
       isCurrent: false,
