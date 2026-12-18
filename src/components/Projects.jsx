@@ -120,18 +120,18 @@ const Projects = () => {
     },
     {
       id: 5,
-      title: "Cosdg Page",
+      title: "SQL Handbook – SQL Learning",
       category: "Frontend",
       type: "Frontend",
-      description: "A modern and responsive corporate hiring and career portal developed for ARINSTA PVT LTD to showcase current job openings and connect talented professionals with available career opportunities.",
+      description: "Developed an interactive SQL learning platform covering Basic to Advanced SQL concepts. It provides a structured collection of SQL commands, syntax, and examples with categorized topics such as DML, DDL, Joins, Aggregates, Constraints, Procedures, Triggers, Indexes, and Transactions.",
       image: arIImg,
       icon: <Code2 className="w-4 h-4 text-purple-400" />,
       tags: [
         { name: "React", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" },
-        { name: "Tailwind CSS", color: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20" },
-        { name: "Framer Motion", color: "text-purple-400 bg-purple-500/10 border-purple-500/20" }
+        { name: "CSS3", color: "text-indigo-400 bg-indigo-500/10 border-indigo-500/20" },
+        { name: "JavaScript", color: "text-yellow-400 bg-yellow-500/10 border-yellow-500/20" }
       ],
-      demoUrl: "https://arinstabyrp.vercel.app/"
+      demoUrl: "https://sqlforyou.vercel.app/"
     }
   ];
 
