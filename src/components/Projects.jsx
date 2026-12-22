@@ -21,6 +21,7 @@ import debateImg from '../assets/debate.png';
 import rlImg from '../assets/rl.png';
 import arIImg from '../assets/arI.png';
 import sqlImg from '../assets/sql.png';
+import tbmsImg from '../assets/tbmsImg.png';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -133,7 +134,25 @@ const Projects = () => {
         { name: "JavaScript", color: "text-yellow-400 bg-yellow-500/10 border-yellow-500/20" }
       ],
       demoUrl: "https://sqlforyou.vercel.app/"
-    }
+    },
+  {
+  id: 6,
+  title: "Travel Booking Management System",
+  category: "Web Apps",
+  type: "Web App",
+  description: "A modern Travel Booking Management System designed to manage customer bookings, travel schedules, vehicle details, payment information, and booking records efficiently. Features include booking entry management, advance payment tracking, customer details, and PDF report generation for easy record management.",
+  image: tbmsImg,
+  icon: <Plane className="w-4 h-4 text-purple-400" />,
+  tags: [
+    { name: "JavaScript", color: "text-yellow-400 bg-yellow-500/10 border-yellow-500/20" },
+    { name: "HTML5", color: "text-orange-400 bg-orange-500/10 border-orange-500/20" },
+    { name: "CSS3", color: "text-blue-400 bg-blue-500/10 border-blue-500/20" },
+    { name: "PDF Report", color: "text-green-400 bg-green-500/10 border-green-500/20" }
+  ],
+  demoUrl: "https://tbms-sigma.vercel.app/"
+}
+
+    
   ];
 
   const filteredProjects = activeFilter === 'All' 
