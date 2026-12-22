@@ -140,7 +140,7 @@ const Projects = () => {
   title: "Travel Booking Management System",
   category: "Web Apps",
   type: "Web App",
-  description: "A modern Travel Booking Management System designed to manage customer bookings, travel schedules, vehicle details, payment information, and booking records efficiently. Features include booking entry management, advance payment tracking, customer details, and PDF report generation for easy record management.",
+  description: "A  Travel Booking Management System designed to manage customer bookings, travel schedules, vehicle details, payment information, and booking records efficiently. Features include booking entry management, advance payment tracking, customer details, and PDF report generation for easy record management.",
   image: tbmsImg,
   icon: <Plane className="w-4 h-4 text-purple-400" />,
   tags: [
